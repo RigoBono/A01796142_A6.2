@@ -1,0 +1,12 @@
+[
+    {
+        "res_id": 5001,
+        "customer_id": 101,
+        "hotel_id": 1
+    },
+    {
+        "res_id": 5002,
+        "customer_id": 102,
+        "hotel_id": 2
+    }
+]

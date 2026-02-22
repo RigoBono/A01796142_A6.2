@@ -1,0 +1,14 @@
+[
+    {
+        "hotel_id": 1,
+        "name": "The Grand Budapest",
+        "location": "Nebelsbad",
+        "rooms": 50
+    },
+    {
+        "hotel_id": 2,
+        "name": "Continental Hotel",
+        "location": "New York",
+        "rooms": 120
+    }
+]
